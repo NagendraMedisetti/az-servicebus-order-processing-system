@@ -1,0 +1,101 @@
+2025-10-28 22:29:19,339 [INFO] Starting worker for subscription='inventory' (team=inventory)
+2025-10-28 22:29:19,339 [INFO] Started worker thread for subscription=inventory (team=inventory)
+2025-10-28 22:29:19,341 [INFO] Starting worker for subscription='payment' (team=payment)
+2025-10-28 22:29:19,341 [INFO] Started worker thread for subscription=payment (team=payment)
+2025-10-28 22:29:19,343 [INFO] Starting worker for subscription='shipping' (team=shipping)
+2025-10-28 22:29:19,343 [INFO] Started worker thread for subscription=shipping (team=shipping)
+2025-10-28 22:29:19,345 [INFO] Starting worker for subscription='notifier' (team=notifier)
+2025-10-28 22:29:19,345 [INFO] Started worker thread for subscription=notifier (team=notifier)
+2025-10-28 22:29:36,461 [INFO] Worker stopped by user
+2025-10-28 22:29:38,108 [INFO] Starting worker for subscription='inventory' (team=inventory)
+2025-10-28 22:29:38,108 [INFO] Started worker thread for subscription=inventory (team=inventory)
+2025-10-28 22:29:38,110 [INFO] Starting worker for subscription='payment' (team=payment)
+2025-10-28 22:29:38,110 [INFO] Started worker thread for subscription=payment (team=payment)
+2025-10-28 22:29:38,111 [INFO] Starting worker for subscription='shipping' (team=shipping)
+2025-10-28 22:29:38,111 [INFO] Started worker thread for subscription=shipping (team=shipping)
+2025-10-28 22:29:38,112 [INFO] Starting worker for subscription='notifier' (team=notifier)
+2025-10-28 22:29:38,113 [INFO] Started worker thread for subscription=notifier (team=notifier)
+2025-10-28 22:29:39,081 [INFO] Connection state changed: None -> <ConnectionState.START: 0>
+2025-10-28 22:29:39,107 [INFO] Connection state changed: None -> <ConnectionState.START: 0>
+2025-10-28 22:29:39,121 [INFO] Connection state changed: None -> <ConnectionState.START: 0>
+2025-10-28 22:29:39,128 [INFO] Connection state changed: None -> <ConnectionState.START: 0>
+2025-10-28 22:29:39,221 [INFO] Connection state changed: <ConnectionState.START: 0> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,221 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,222 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.OPEN_PIPE: 4>
+2025-10-28 22:29:39,223 [INFO] Session state changed: <SessionState.UNMAPPED: 0> -> <SessionState.BEGIN_SENT: 1>
+2025-10-28 22:29:39,225 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,225 [INFO] Management link receiver state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,226 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,226 [INFO] Management link sender state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,244 [INFO] Connection state changed: <ConnectionState.START: 0> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,245 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,246 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.OPEN_PIPE: 4>
+2025-10-28 22:29:39,246 [INFO] Session state changed: <SessionState.UNMAPPED: 0> -> <SessionState.BEGIN_SENT: 1>
+2025-10-28 22:29:39,248 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,249 [INFO] Management link receiver state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,249 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,250 [INFO] Management link sender state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,258 [INFO] Connection state changed: <ConnectionState.START: 0> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,259 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,260 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.OPEN_PIPE: 4>
+2025-10-28 22:29:39,260 [INFO] Session state changed: <SessionState.UNMAPPED: 0> -> <SessionState.BEGIN_SENT: 1>
+2025-10-28 22:29:39,262 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,263 [INFO] Management link receiver state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,264 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,265 [INFO] Management link sender state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,266 [INFO] Connection state changed: <ConnectionState.START: 0> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,267 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.HDR_SENT: 2>
+2025-10-28 22:29:39,267 [INFO] Connection state changed: <ConnectionState.HDR_SENT: 2> -> <ConnectionState.OPEN_PIPE: 4>
+2025-10-28 22:29:39,268 [INFO] Session state changed: <SessionState.UNMAPPED: 0> -> <SessionState.BEGIN_SENT: 1>
+2025-10-28 22:29:39,269 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,270 [INFO] Management link receiver state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,271 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,271 [INFO] Management link sender state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,305 [INFO] Connection state changed: <ConnectionState.OPEN_PIPE: 4> -> <ConnectionState.OPEN_SENT: 7>
+2025-10-28 22:29:39,313 [INFO] Connection state changed: <ConnectionState.OPEN_PIPE: 4> -> <ConnectionState.OPEN_SENT: 7>
+2025-10-28 22:29:39,326 [INFO] Connection state changed: <ConnectionState.OPEN_PIPE: 4> -> <ConnectionState.OPEN_SENT: 7>
+2025-10-28 22:29:39,335 [INFO] Connection state changed: <ConnectionState.OPEN_PIPE: 4> -> <ConnectionState.OPEN_SENT: 7>
+2025-10-28 22:29:39,364 [INFO] Connection state changed: <ConnectionState.OPEN_SENT: 7> -> <ConnectionState.OPENED: 9>
+2025-10-28 22:29:39,370 [INFO] Connection state changed: <ConnectionState.OPEN_SENT: 7> -> <ConnectionState.OPENED: 9>
+2025-10-28 22:29:39,377 [INFO] Connection state changed: <ConnectionState.OPEN_SENT: 7> -> <ConnectionState.OPENED: 9>
+2025-10-28 22:29:39,387 [INFO] Connection state changed: <ConnectionState.OPEN_SENT: 7> -> <ConnectionState.OPENED: 9>
+2025-10-28 22:29:39,415 [INFO] Session state changed: <SessionState.BEGIN_SENT: 1> -> <SessionState.MAPPED: 3>
+2025-10-28 22:29:39,422 [INFO] Session state changed: <SessionState.BEGIN_SENT: 1> -> <SessionState.MAPPED: 3>
+2025-10-28 22:29:39,429 [INFO] Session state changed: <SessionState.BEGIN_SENT: 1> -> <SessionState.MAPPED: 3>
+2025-10-28 22:29:39,438 [INFO] Session state changed: <SessionState.BEGIN_SENT: 1> -> <SessionState.MAPPED: 3>
+2025-10-28 22:29:39,466 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,467 [INFO] Management link receiver state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,473 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,473 [INFO] Management link receiver state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,480 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,481 [INFO] Management link receiver state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,489 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,489 [INFO] Management link receiver state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,518 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,518 [INFO] Management link sender state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,524 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,524 [INFO] Management link sender state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,532 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,532 [INFO] Management link sender state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,541 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,542 [INFO] Management link sender state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,740 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,747 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,754 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,765 [INFO] Link state changed: <LinkState.DETACHED: 0> -> <LinkState.ATTACH_SENT: 1>
+2025-10-28 22:29:39,811 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,818 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,824 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:29:39,835 [INFO] Link state changed: <LinkState.ATTACH_SENT: 1> -> <LinkState.ATTACHED: 3>
+2025-10-28 22:32:55,742 [INFO] Sub=notifier got message id=ORD1001 delivery_count=0
+2025-10-28 22:32:55,743 [INFO] Sub=inventory got message id=ORD1001 delivery_count=0
+2025-10-28 22:32:55,743 [INFO] Sub=payment got message id=ORD1001 delivery_count=0
+2025-10-28 22:32:55,743 [INFO] Sub=shipping got message id=ORD1001 delivery_count=0
+2025-10-28 22:32:55,744 [INFO] [NOTIFIER] OrderID=UNKNOWN | Total=2499.99 | Customer=N/A | Items=[{'sku': 'A101', 'qty': 2, 'price': 499.99}, {'sku': 'B204', 'qty': 1, 'price': 1500.0}]
+2025-10-28 22:32:55,744 [INFO] [INVENTORY] OrderID=UNKNOWN | Total=2499.99 | Customer=N/A | Items=[{'sku': 'A101', 'qty': 2, 'price': 499.99}, {'sku': 'B204', 'qty': 1, 'price': 1500.0}]
+2025-10-28 22:32:55,745 [INFO] [PAYMENT] OrderID=UNKNOWN | Total=2499.99 | Customer=N/A | Items=[{'sku': 'A101', 'qty': 2, 'price': 499.99}, {'sku': 'B204', 'qty': 1, 'price': 1500.0}]
+2025-10-28 22:32:55,745 [INFO] [SHIPPING] OrderID=UNKNOWN | Total=2499.99 | Customer=N/A | Items=[{'sku': 'A101', 'qty': 2, 'price': 499.99}, {'sku': 'B204', 'qty': 1, 'price': 1500.0}]
+2025-10-28 22:32:55,746 [INFO] Completed message id=ORD1001 on sub=notifier
+2025-10-28 22:32:55,747 [INFO] Completed message id=ORD1001 on sub=inventory
+2025-10-28 22:32:55,747 [INFO] Completed message id=ORD1001 on sub=payment
+2025-10-28 22:32:55,748 [INFO] Completed message id=ORD1001 on sub=shipping
